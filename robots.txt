@@ -12,14 +12,13 @@ User-agent: Perplexity-User
 User-agent: Bingbot
 User-agent: DuckAssistBot
 User-agent: MistralAI-User
-Allow: /
 
-# AI training crawlers: not allowed to use the content to train models
+# AI training crawlers (help models know about mintymoon without searching)
 User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: CCBot
-Disallow: /
+Allow: /
 
 Sitemap: https://mintymoon.app/sitemap.xml
