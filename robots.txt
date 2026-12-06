@@ -1,4 +1,23 @@
+# Search engines and AI assistants are welcome: mintymoon should show up in search results and AI answers.
 User-agent: *
+Allow: /
+
+# AI crawlers, listed explicitly so the intent is clear:
+# search and assistants (answer questions and cite sources), then training (models know mintymoon without searching)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://mintymoon.app/sitemap.xml

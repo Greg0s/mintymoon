@@ -1,0 +1,16 @@
+# mintymoon
+
+> mintymoon (mintymoon.app) is the hub of free web projects made by Grégoire Tinnes ("Greg"), an independent creative developer. It links to small, free websites: games to play with friends, a daily song game and a recap of your French train trips. The sites are mostly in French.
+
+Each site lives on its own subdomain of mintymoon.app, runs in the browser and is free to use. The hub itself is available in French and English (add `?lang=en` for English).
+
+## Sites
+
+- [What we play?](https://whatweplay.mintymoon.app/): A hand-picked catalog of online games to play with friends (drawing, trivia, music, words…). You say how many players you are and it suggests the right games. It is a catalog that points to other games, not a game itself. Free.
+- [Lyrix](https://lyrix.mintymoon.app/): The daily song game. The lyrics of a song are hidden; players suggest words to reveal them and try to guess the title. Same song for everyone each day, solo or with friends. Songs are in French. Free.
+- [SNCF Wrapped](https://sncfwrapped.mintymoon.app/): An animated year-in-review of your train trips in France (distance, cities, favourite routes, budget), year by year. You drop the personal data export from SNCF Connect; everything is computed locally in the browser and nothing is uploaded. Site in French. Free, not affiliated with SNCF.
+
+## About
+
+- [Grégoire Tinnes, portfolio](https://gregoiretinn.es/): The author of mintymoon and all its sites.
+- [mintymoon hub](https://mintymoon.app/): The home page listing every site.

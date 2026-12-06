@@ -54,8 +54,11 @@
   }
 
   const fromUrl = new URLSearchParams(location.search).get("lang");
-  let lang = STRINGS[fromUrl] ? fromUrl
-    : read() || ((navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en");
+  // Crawlers (Googlebot renders in en-US) keep the French HTML as served, so the
+  // indexed text matches the French title and description
+  const isBot = /bot\/|crawler|spider|slurp/i.test(navigator.userAgent);
+  const guess = isBot || (navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en";
+  let lang = STRINGS[fromUrl] ? fromUrl : read() || guess;
   if (!STRINGS[lang]) lang = "fr";
   apply(lang);
 
