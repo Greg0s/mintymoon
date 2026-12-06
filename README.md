@@ -9,3 +9,5 @@ Hub de [mintymoon.app](https://mintymoon.app) : une page qui mène vers les site
 ## Ajouter un site
 
 Copier un bloc `<a class="portal">` dans `index.html`, ajouter ses textes FR/EN dans `assets/main.js`, et son URL dans `scripts/capture-previews.mjs`.
+
+Pour le SEO, ajouter aussi le site dans l'ItemList JSON-LD de `index.html` (et `numberOfItems`) et dans `llms.txt`.
