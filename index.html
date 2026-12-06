@@ -6,6 +6,7 @@
   <title>mintymoon · Jeux entre amis, chanson du jour et récap SNCF</title>
   <meta name="description" content="Le hub des projets de Grégoire Tinnes, développeur créatif indépendant : jeux, outils web gratuits et bien plus encore, à explorer !">
   <meta name="author" content="Grégoire Tinnes">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070A1A">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://mintymoon.app/">
@@ -31,7 +32,7 @@
   <meta property="og:image:alt" content="Logo mintymoon : un croissant de lune menthe sur un ciel étoilé">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Structured data: site name + logo for Google -->
+  <!-- Structured data: site, owner and the list of mintymoon sites (read by Google and AI answer engines) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,8 +43,20 @@
         "name": "mintymoon",
         "alternateName": ["Mintymoon", "mintymoon.app"],
         "url": "https://mintymoon.app/",
+        "description": "Le hub des projets de Grégoire Tinnes, développeur créatif indépendant : jeux, outils web gratuits et bien plus encore, à explorer !",
         "inLanguage": ["fr", "en"],
         "publisher": { "@id": "https://mintymoon.app/#org" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://mintymoon.app/#webpage",
+        "url": "https://mintymoon.app/",
+        "name": "mintymoon · Jeux entre amis, chanson du jour et récap SNCF",
+        "isPartOf": { "@id": "https://mintymoon.app/#website" },
+        "about": { "@id": "https://mintymoon.app/#org" },
+        "primaryImageOfPage": "https://mintymoon.app/assets/og-image.jpg",
+        "inLanguage": "fr",
+        "mainEntity": { "@id": "https://mintymoon.app/#sites" }
       },
       {
         "@type": "Organization",
@@ -51,11 +64,91 @@
         "name": "mintymoon",
         "url": "https://mintymoon.app/",
         "logo": "https://mintymoon.app/assets/icons/icon-512.png",
-        "founder": { "@type": "Person", "name": "Grégoire Tinnes", "url": "https://gregoiretinn.es/" }
+        "description": "Collection de sites web gratuits créés par Grégoire Tinnes : jeux et outils en ligne, en français.",
+        "founder": { "@id": "https://mintymoon.app/#greg" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mintymoon.app/#greg",
+        "name": "Grégoire Tinnes",
+        "alternateName": "Greg",
+        "jobTitle": "Développeur créatif indépendant",
+        "url": "https://gregoiretinn.es/",
+        "sameAs": ["https://gregoiretinn.es/", "https://github.com/Greg0s"]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://mintymoon.app/#sites",
+        "name": "Les sites mintymoon",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebApplication",
+              "@id": "https://whatweplay.mintymoon.app/#app",
+              "name": "What we play?",
+              "url": "https://whatweplay.mintymoon.app/",
+              "description": "Le catalogue des jeux en ligne à faire entre amis. Indiquez combien vous êtes et trouvez le bon jeu dans une sélection faite à la main : dessin, quiz, musique, mots…",
+              "applicationCategory": "EntertainmentApplication",
+              "operatingSystem": "Web",
+              "browserRequirements": "Navigateur web récent",
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "image": "https://mintymoon.app/assets/previews/whatweplay.jpg",
+              "author": { "@id": "https://mintymoon.app/#greg" },
+              "publisher": { "@id": "https://mintymoon.app/#org" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebApplication",
+              "@id": "https://lyrix.mintymoon.app/#app",
+              "name": "Lyrix",
+              "url": "https://lyrix.mintymoon.app/",
+              "description": "Le jeu de la chanson du jour. Les paroles sont cachées : proposez des mots pour les dévoiler et trouvez le titre. La même chanson pour tout le monde, en solo ou entre amis.",
+              "applicationCategory": "GameApplication",
+              "genre": ["Jeu musical", "Jeu quotidien", "Jeu de mots"],
+              "operatingSystem": "Web",
+              "browserRequirements": "Navigateur web récent",
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "image": "https://mintymoon.app/assets/previews/lyrix.jpg",
+              "author": { "@id": "https://mintymoon.app/#greg" },
+              "publisher": { "@id": "https://mintymoon.app/#org" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebApplication",
+              "@id": "https://sncfwrapped.mintymoon.app/#app",
+              "name": "SNCF Wrapped",
+              "url": "https://sncfwrapped.mintymoon.app/",
+              "description": "Le récap animé de vos trajets en train : kilomètres, villes, trajets favoris et budget, année par année. Déposez l’export de vos données SNCF Connect, tout est calculé dans votre navigateur et rien n’est envoyé.",
+              "applicationCategory": "LifestyleApplication",
+              "operatingSystem": "Web",
+              "browserRequirements": "Navigateur web récent",
+              "inLanguage": "fr",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "image": "https://mintymoon.app/assets/previews/sncfwrapped.jpg",
+              "author": { "@id": "https://mintymoon.app/#greg" },
+              "publisher": { "@id": "https://mintymoon.app/#org" }
+            }
+          }
+        ]
       }
     ]
   }
   </script>
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 
   <link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
